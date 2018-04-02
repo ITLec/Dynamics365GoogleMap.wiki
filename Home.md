@@ -1,7 +1,7 @@
 Welcome to the Dynamics365GoogleMap wiki!
 
 Current Version 20180214
-
+![](https://3.bp.blogspot.com/-gS2uDqda2SE/Wo858pPodTI/AAAAAAAALwk/FICy5cOg_y4hXM7kRs7JT1SKQoNmWitIACLcBGAs/s1600/2-%2BGoogle%2BConfigration%2BEntity.png)
 [ITLec Google Map V 20180214](http://www.itlec.com/2018/02/ITLec-Google-Map-V-20180214.html)
 
 [Managed Solution](https://github.com/ITLec/Dynamics365GoogleMap/raw/master/ITLec_D365GoogleMap%20-%20Managed%20V%202018.02.14.zip)
