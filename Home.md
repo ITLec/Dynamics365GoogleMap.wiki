@@ -1,6 +1,8 @@
 Welcome to the Dynamics365GoogleMap wiki!
 
 
+
+/*******************************************************************************/
 Dynamics 365 Google Map Integration & Dashboards 
 
 ![](https://4.bp.blogspot.com/-V7YdS22C90s/WW7u83MO22I/AAAAAAAAFy8/jPkvt3ARKEcoS8KNeg4Zo62K3AiMt6CzACLcBGAs/s1600/2-%2BReview.png)
